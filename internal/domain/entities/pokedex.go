@@ -1,4 +1,4 @@
-package main
+package entities
 
 type Pokedex struct {
 	Caught map[int]bool
